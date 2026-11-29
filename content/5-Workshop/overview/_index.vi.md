@@ -23,4 +23,3 @@ Một nhân viên chuyển tiếp thư nghi lừa đảo, còn đồng nghiệp 
 
 **Hai ranh giới cần chỉ được trên hình.** PhishGuardEdge kiểm lưu lượng đi qua CloudFront. File đi thẳng đến S3 bằng form ký sẵn. Lambda dùng mạng do AWS quản lý trong template SAM này. Khung Region và nhóm dịch vụ thể hiện vị trí và trách nhiệm. Bước QR đọc URL ngay trong ảnh, lược query và fragment khi hiển thị, rồi chuyển chỉ dấu cho Triage. Callback thuộc chính Task của Step Functions gọi PrepareApproval.
 
-

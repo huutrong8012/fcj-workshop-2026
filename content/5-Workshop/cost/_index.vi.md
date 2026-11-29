@@ -112,4 +112,3 @@ Cộng 23 giá trị ngày được đúng bằng dòng *Service total* của fi
 - **Đo AI và OCR ở đúng bước.** Tách ảnh khỏi văn bản khi đo `Billed Duration` của Extract. Với Synthesize, đo token thực tế và số ca thật sự tới bước này trước khi chỉnh độ dài ngữ cảnh hoặc đổi model. Hai lớp kiểm soát dễ bị tính sót là Guardrails và truy vấn KB. [Lambda](https://aws.amazon.com/lambda/pricing/) · [Bedrock](https://aws.amazon.com/bedrock/pricing/) · [S3 Vectors](https://aws.amazon.com/s3/pricing/)
 - **Dọn theo vòng đời dữ liệu.** Kiểm tra log retention, các phiên bản object cũ và bucket intake sau demo. Giữ thời hạn bảo toàn bằng chứng của bucket evidence. So sánh lại dự toán khi có số đo dung lượng hoặc thời lượng OCR mới. [S3](https://aws.amazon.com/s3/pricing/) · [KMS](https://aws.amazon.com/kms/pricing/)
 
-

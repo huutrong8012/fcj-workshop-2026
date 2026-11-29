@@ -112,4 +112,3 @@ Summing the 23 daily totals reproduces the export’s *Service total*. At cent p
 - **Measure AI and OCR at the step that incurs the charge.** Separate image and text cases when sampling Extract’s `Billed Duration`. For Synthesize, measure tokens and the number of cases that reach this step before changing model or context length. Include Guardrails and KB queries when comparing alternatives. [Lambda](https://aws.amazon.com/lambda/pricing/) · [Bedrock](https://aws.amazon.com/bedrock/pricing/) · [S3 Vectors](https://aws.amazon.com/s3/pricing/)
 - **Clean up according to retention requirements.** Review log retention, older object versions and intake storage after the demo. Preserve the evidence retention period. Recalculate when new measurements of storage volume or OCR duration are available. [S3](https://aws.amazon.com/s3/pricing/) · [KMS](https://aws.amazon.com/kms/pricing/)
 
-

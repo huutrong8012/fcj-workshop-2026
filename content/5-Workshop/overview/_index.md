@@ -23,4 +23,3 @@ An employee forwards a suspicious email while a colleague submits a screenshot o
 
 **Two boundaries to point out.** PhishGuardEdge protects traffic through CloudFront. The signed upload goes directly to S3. Lambda uses AWS-managed networking in this SAM template. The region and the service groups indicate placement and responsibility. QR extraction reads a URL locally, strips query and fragment for display, and supplies an indicator to Triage. The approval callback belongs to the Step Functions task that invokes PrepareApproval.
 
-
